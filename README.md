@@ -338,3 +338,10 @@ Application Service
 
 This architecture cleanly separates **persistent storage**, **business logic**, and **real-time state propagation**, allowing the backend to support thousands of concurrent collaborative users while remaining easy to maintain and extend.
 
+# 🔗 Frontend Repository
+
+This frontend application is designed to work with 
+
+**GitHub Repository:**
+https://github.com/rizwan-amir123/collaborative-workspace-ui
+
